@@ -33,9 +33,3 @@ let id: String
 ``` swift
 let prompt: Prompt?
 ```
-
-### `triggers`
-
-``` swift
-let triggers: [Trigger]?
-```

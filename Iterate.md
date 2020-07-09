@@ -138,12 +138,6 @@ Cached copy of the user properties that was loaded from UserDefaults
 var cachedUserProperties: UserProperties?
 ```
 
-### `responseProperties`
-
-``` swift
-var responseProperties: ResponseProperties?
-```
-
 ## Methods
 
 ### `initCurrentContext()`
@@ -194,12 +188,6 @@ public func configure(apiKey: String, apiHost: String? = DefaultAPIHost)
 
 ``` swift
 public func identify(userProperties: UserProperties?)
-```
-
-### `identify(responseProperties:)`
-
-``` swift
-public func identify(responseProperties: ResponseProperties?)
 ```
 
 ### `preview(url:)`
