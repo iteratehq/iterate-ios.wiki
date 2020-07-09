@@ -1,0 +1,5 @@
+# DefaultAPIHost
+
+``` swift
+let DefaultAPIHost
+```
