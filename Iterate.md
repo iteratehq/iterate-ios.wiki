@@ -138,6 +138,12 @@ Cached copy of the user properties that was loaded from UserDefaults
 var cachedUserProperties: UserProperties?
 ```
 
+### `responseProperties`
+
+``` swift
+var responseProperties: ResponseProperties?
+```
+
 ## Methods
 
 ### `initCurrentContext()`
@@ -150,27 +156,18 @@ in the app, etc. Anything that may be used for targeting.
 func initCurrentContext() -> EmbedContext
 ```
 
-### `embedRequest(context:complete:)`
+### `sendEvent(name:complete:)`
 
-Helper method used when calling the embed endpoint which is responsible for updating the user API key
-if a new one is returned
+Send event to determine if a survey should be shown
 
 ``` swift
-func embedRequest(context: EmbedContext, complete: @escaping (EmbedResponse?, Error?) -> Void)
+public func sendEvent(name: String, complete: ((Survey?, Error?) -> Void)? = nil)
 ```
 
 #### Parameters
 
-  - context: - context: Embed context data
-  - complete: - complete: Callback returning the response and error from the embed endpoint
-
-### `updateApiKey()`
-
-Update the API client to use the latest API key. We prefer to use the user API key and fall back to the company key
-
-``` swift
-func updateApiKey()
-```
+  - name: - name: Event name
+  - complete: - complete: optional callback with the results of the request
 
 ### `configure(apiKey:apiHost:)`
 
@@ -183,12 +180,6 @@ public func configure(apiKey: String, apiHost: String? = DefaultAPIHost)
 #### Parameters
 
   - apiKey: - apiKey: Your Iterate API Key, you can find this on your settings page
-
-### `identify(userProperties:)`
-
-``` swift
-public func identify(userProperties: UserProperties?)
-```
 
 ### `preview(url:)`
 
@@ -215,15 +206,36 @@ public func preview(surveyId: String)
 
   - surveyId: - surveyId: The id of the survey to preview
 
-### `sendEvent(name:complete:)`
-
-Send event to determine if a survey should be shown
+### `identify(userProperties:)`
 
 ``` swift
-public func sendEvent(name: String, complete: ((Survey?, Error?) -> Void)? = nil)
+public func identify(userProperties: UserProperties?)
+```
+
+### `identify(responseProperties:)`
+
+``` swift
+public func identify(responseProperties: ResponseProperties?)
+```
+
+### `embedRequest(context:complete:)`
+
+Helper method used when calling the embed endpoint which is responsible for updating the user API key
+if a new one is returned
+
+``` swift
+func embedRequest(context: EmbedContext, complete: @escaping (EmbedResponse?, Error?) -> Void)
 ```
 
 #### Parameters
 
-  - name: - name: Event name
-  - complete: - complete: optional callback with the results of the request
+  - context: - context: Embed context data
+  - complete: - complete: Callback returning the response and error from the embed endpoint
+
+### `updateApiKey()`
+
+Update the API client to use the latest API key. We prefer to use the user API key and fall back to the company key
+
+``` swift
+func updateApiKey()
+```
