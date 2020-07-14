@@ -3,7 +3,7 @@
 The Iterate class is the primary class of the SDK, the main entry point is the shared singleton property
 
 ``` swift
-public class Iterate
+public final class Iterate
 ```
 
 ## Initializers
@@ -146,16 +146,6 @@ var responseProperties: ResponseProperties?
 
 ## Methods
 
-### `initCurrentContext()`
-
-Generate a embed context that represents the current state of the user.
-In the future this may set the current 'view' the user is on, how long they've been
-in the app, etc. Anything that may be used for targeting.
-
-``` swift
-func initCurrentContext() -> EmbedContext
-```
-
 ### `sendEvent(name:complete:)`
 
 Send event to determine if a survey should be shown
@@ -224,7 +214,7 @@ Helper method used when calling the embed endpoint which is responsible for upda
 if a new one is returned
 
 ``` swift
-func embedRequest(context: EmbedContext, complete: @escaping (EmbedResponse?, Error?) -> Void)
+private func embedRequest(context: EmbedContext, complete: @escaping (EmbedResponse?, Error?) -> Void)
 ```
 
 #### Parameters
@@ -237,5 +227,15 @@ func embedRequest(context: EmbedContext, complete: @escaping (EmbedResponse?, Er
 Update the API client to use the latest API key. We prefer to use the user API key and fall back to the company key
 
 ``` swift
-func updateApiKey()
+private func updateApiKey()
+```
+
+### `initCurrentContext()`
+
+Generate a embed context that represents the current state of the user.
+In the future this may set the current 'view' the user is on, how long they've been
+in the app, etc. Anything that may be used for targeting.
+
+``` swift
+private func initCurrentContext() -> EmbedContext
 ```
