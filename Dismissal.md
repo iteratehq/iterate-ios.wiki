@@ -16,12 +16,6 @@ public struct Dismissal: Codable
 let id: String
 ```
 
-### `lastDismissed`
-
-``` swift
-let lastDismissed: String
-```
-
 ### `surveyId`
 
 ``` swift

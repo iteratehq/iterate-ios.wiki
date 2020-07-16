@@ -10,10 +10,10 @@ public struct Survey: Codable
 
 ## Properties
 
-### `color`
+### `colorHex`
 
 ``` swift
-let color: String
+let colorHex: String
 ```
 
 ### `companyId`

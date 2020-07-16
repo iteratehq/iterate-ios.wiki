@@ -16,12 +16,6 @@ public struct Displayed: Codable
 let id: String
 ```
 
-### `lastDisplayed`
-
-``` swift
-let lastDisplayed: String
-```
-
 ### `surveyId`
 
 ``` swift
