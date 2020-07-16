@@ -46,6 +46,14 @@ let PreviewParameter
 let Version
 ```
 
+### `DefaultAPIHost`
+
+Default API host
+
+``` swift
+let DefaultAPIHost
+```
+
 ### `urlScheme`
 
 URL Scheme of the app, used for previewing surveys
@@ -116,26 +124,10 @@ The API key for a user, this is returned by the server the first time a request 
 var userApiKey: String?
 ```
 
-### `cachedUserApiKey`
-
-Cached copy of the user API key that was loaded from UserDefaults
-
-``` swift
-var cachedUserApiKey: String?
-```
-
 ### `userProperties`
 
 ``` swift
 var userProperties: UserProperties?
-```
-
-### `cachedUserProperties`
-
-Cached copy of the user properties that was loaded from UserDefaults
-
-``` swift
-var cachedUserProperties: UserProperties?
 ```
 
 ### `responseProperties`
@@ -164,7 +156,7 @@ public func sendEvent(name: String, complete: ((Survey?, Error?) -> Void)? = nil
 Configure sets the necessary configuration properties. This should be called before any other methods.
 
 ``` swift
-public func configure(apiKey: String, apiHost: String? = DefaultAPIHost)
+public func configure(apiKey: String, apiHost: String? = Iterate.DefaultAPIHost)
 ```
 
 #### Parameters
@@ -228,14 +220,4 @@ Update the API client to use the latest API key. We prefer to use the user API k
 
 ``` swift
 private func updateApiKey()
-```
-
-### `initCurrentContext()`
-
-Generate a embed context that represents the current state of the user.
-In the future this may set the current 'view' the user is on, how long they've been
-in the app, etc. Anything that may be used for targeting.
-
-``` swift
-private func initCurrentContext() -> EmbedContext
 ```

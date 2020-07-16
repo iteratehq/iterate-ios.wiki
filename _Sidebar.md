@@ -1,7 +1,7 @@
 <details>
 <summary>Types</summary>
 
-  - [Dismissed](/Dismissed)
+  - [Dismissal](/Dismissal)
   - [Displayed](/Displayed)
   - [Iterate](/Iterate)
   - [IterateError](/IterateError)
@@ -19,12 +19,5 @@
 
   - [ResponseProperties](/ResponseProperties)
   - [UserProperties](/UserProperties)
-
-</details>
-
-<details>
-<summary>Global Variables</summary>
-
-  - [DefaultAPIHost](/DefaultAPIHost)
 
 </details>

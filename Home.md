@@ -1,6 +1,6 @@
 # Types
 
-  - [Dismissed](/Dismissed)
+  - [Dismissal](/Dismissal)
   - [Displayed](/Displayed)
   - [UserPropertyValue](/UserPropertyValue):
     User property values can be a string, int, or bool
@@ -17,7 +17,3 @@
 
   - [UserProperties](/UserProperties)
   - [ResponseProperties](/ResponseProperties)
-
-# Global Variables
-
-  - [DefaultAPIHost](/DefaultAPIHost)
