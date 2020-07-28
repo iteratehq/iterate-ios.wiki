@@ -12,14 +12,6 @@ public struct ResponsePropertyValue
 public init(_ value: Any)
 ```
 
-## Properties
-
-### `value`
-
-``` swift
-let value: Any
-```
-
 ## Methods
 
 ### `typeString()`

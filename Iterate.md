@@ -6,20 +6,6 @@ The Iterate class is the primary class of the SDK, the main entry point is the s
 public final class Iterate
 ```
 
-## Initializers
-
-### `init(storage:)`
-
-Initializer
-
-``` swift
-init(storage: StorageEngine = Storage.shared)
-```
-
-#### Parameters
-
-  - storage: - storage: Storage engine to use
-
 ## Properties
 
 ### `shared`
@@ -40,100 +26,12 @@ Query parameter used to set the preview mode
 let PreviewParameter
 ```
 
-### `Version`
-
-``` swift
-let Version
-```
-
 ### `DefaultAPIHost`
 
 Default API host
 
 ``` swift
 let DefaultAPIHost
-```
-
-### `urlScheme`
-
-URL Scheme of the app, used for previewing surveys
-
-``` swift
-var urlScheme
-```
-
-### `api`
-
-API Client, which will be initialized when the API key is
-
-``` swift
-var api: APIClient?
-```
-
-### `apiHost`
-
-Optional API host override to use when creating the API client
-
-``` swift
-var apiHost: String?
-```
-
-### `previewingSurveyId`
-
-The id of the survey being previewed
-
-``` swift
-var previewingSurveyId: String?
-```
-
-### `storage`
-
-Storage engine for storing user data like their API key and user attributes
-
-``` swift
-var storage: StorageEngine
-```
-
-### `container`
-
-Container manages the overlay window
-
-``` swift
-let container
-```
-
-### `bundle`
-
-``` swift
-var bundle: Bundle?
-```
-
-### `companyApiKey`
-
-You Iterate API Key, you can get this from your settings page
-
-``` swift
-var companyApiKey: String?
-```
-
-### `userApiKey`
-
-The API key for a user, this is returned by the server the first time a request is made by a new user
-
-``` swift
-var userApiKey: String?
-```
-
-### `userProperties`
-
-``` swift
-var userProperties: UserProperties?
-```
-
-### `responseProperties`
-
-``` swift
-var responseProperties: ResponseProperties?
 ```
 
 ## Methods
@@ -198,26 +96,4 @@ public func identify(userProperties: UserProperties?)
 
 ``` swift
 public func identify(responseProperties: ResponseProperties?)
-```
-
-### `embedRequest(context:complete:)`
-
-Helper method used when calling the embed endpoint which is responsible for updating the user API key
-if a new one is returned
-
-``` swift
-private func embedRequest(context: EmbedContext, complete: @escaping (EmbedResponse?, Error?) -> Void)
-```
-
-#### Parameters
-
-  - context: - context: Embed context data
-  - complete: - complete: Callback returning the response and error from the embed endpoint
-
-### `updateApiKey()`
-
-Update the API client to use the latest API key. We prefer to use the user API key and fall back to the company key
-
-``` swift
-private func updateApiKey()
 ```

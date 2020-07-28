@@ -24,14 +24,6 @@ public init(from decoder: Decoder) throws
 public init<T: Encodable>(_ wrapped: T)
 ```
 
-## Properties
-
-### `_encode`
-
-``` swift
-let _encode: (Encoder) throws -> Void
-```
-
 ## Methods
 
 ### `encode(to:)`
