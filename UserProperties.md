@@ -1,5 +1,5 @@
 # UserProperties
 
 ``` swift
-public typealias UserProperties = [String: UserPropertyValue]
+public typealias UserProperties = [String:​ UserPropertyValue]
 ```

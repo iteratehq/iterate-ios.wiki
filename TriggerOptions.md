@@ -1,7 +1,7 @@
 # TriggerOptions
 
 ``` swift
-public struct TriggerOptions: Codable
+public struct TriggerOptions:​ Codable
 ```
 
 ## Inheritance

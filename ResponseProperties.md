@@ -1,5 +1,5 @@
 # ResponseProperties
 
 ``` swift
-public typealias ResponseProperties = [String: ResponsePropertyValue]
+public typealias ResponseProperties = [String:​ ResponsePropertyValue]
 ```

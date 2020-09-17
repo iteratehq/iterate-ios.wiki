@@ -1,7 +1,7 @@
 # Survey
 
 ``` swift
-public struct Survey: Codable
+public struct Survey:​ Codable
 ```
 
 ## Inheritance
