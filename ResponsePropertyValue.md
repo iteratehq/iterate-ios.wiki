@@ -6,10 +6,10 @@ public struct ResponsePropertyValue
 
 ## Initializers
 
-### `init(_:​)`
+### `init(_:)`
 
 ``` swift
-public init(_ value:​ Any)
+public init(_ value: Any)
 ```
 
 ## Methods

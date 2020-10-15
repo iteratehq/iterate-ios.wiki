@@ -31,69 +31,69 @@ let PreviewParameter = "iterate_preview"
 Default API host
 
 ``` swift
-let DefaultAPIHost = "https:​//iteratehq.com"
+let DefaultAPIHost = "https://iteratehq.com"
 ```
 
 ## Methods
 
-### `sendEvent(name:​complete:​)`
+### `sendEvent(name:complete:)`
 
 Send event to determine if a survey should be shown
 
 ``` swift
-public func sendEvent(name:​ String, complete:​ ((Survey?, Error?) -> Void)? = nil)
+public func sendEvent(name: String, complete: ((Survey?, Error?) -> Void)? = nil)
 ```
 
 #### Parameters
 
-  - name:​ Event name
-  - complete:​ optional callback with the results of the request
+  - name: Event name
+  - complete: optional callback with the results of the request
 
-### `configure(apiKey:​apiHost:​)`
+### `configure(apiKey:apiHost:)`
 
 Configure sets the necessary configuration properties. This should be called before any other methods.
 
 ``` swift
-public func configure(apiKey:​ String, apiHost:​ String? = Iterate.DefaultAPIHost)
+public func configure(apiKey: String, apiHost: String? = Iterate.DefaultAPIHost)
 ```
 
 #### Parameters
 
-  - apiKey:​ Your Iterate API Key, you can find this on your settings page
+  - apiKey: Your Iterate API Key, you can find this on your settings page
 
-### `preview(url:​)`
+### `preview(url:)`
 
 Preview processes the custom scheme url that was used to open the app and sets
 the preview mode to the surveyId passed in
 
 ``` swift
-public func preview(url:​ URL)
+public func preview(url: URL)
 ```
 
 #### Parameters
 
-  - url:​ The URL that opened the application
+  - url: The URL that opened the application
 
-### `preview(surveyId:​)`
+### `preview(surveyId:)`
 
 Preview a specific survey using it's id
 
 ``` swift
-public func preview(surveyId:​ String)
+public func preview(surveyId: String)
 ```
 
 #### Parameters
 
-  - surveyId:​ The id of the survey to preview
+  - surveyId: The id of the survey to preview
 
-### `identify(userProperties:​)`
+### `identify(userProperties:)`
 
 ``` swift
-public func identify(userProperties:​ UserProperties?)
+public func identify(userProperties: UserProperties?)
 ```
 
-### `identify(responseProperties:​)`
+### `identify(responseProperties:)`
 
 ``` swift
-public func identify(responseProperties:​ ResponseProperties?)
+public func identify(responseProperties: ResponseProperties?)
 ```

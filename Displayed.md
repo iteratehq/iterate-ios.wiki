@@ -1,7 +1,7 @@
 # Displayed
 
 ``` swift
-public struct Displayed:​ Codable
+public struct Displayed: Codable
 ```
 
 ## Inheritance

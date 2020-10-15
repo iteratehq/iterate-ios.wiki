@@ -1,7 +1,7 @@
 # Prompt
 
 ``` swift
-public struct Prompt:​ Codable
+public struct Prompt: Codable
 ```
 
 ## Inheritance

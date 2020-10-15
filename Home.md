@@ -2,7 +2,7 @@
 
   - [Dismissal](./Dismissal)
   - [Displayed](./Displayed)
-  - [UserPropertyValue](./UserPropertyValue):​
+  - [UserPropertyValue](./UserPropertyValue):
     User property values can be a string, int, or bool
   - [ResponsePropertyValue](./ResponsePropertyValue)
   - [Survey](./Survey)
@@ -10,7 +10,7 @@
   - [Trigger](./Trigger)
   - [TriggerOptions](./TriggerOptions)
   - [IterateError](./IterateError)
-  - [Iterate](./Iterate):​
+  - [Iterate](./Iterate):
     The Iterate class is the primary class of the SDK, the main entry point is the shared singleton property
 
 # Global Typealiases

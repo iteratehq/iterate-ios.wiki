@@ -13,7 +13,7 @@ public enum IterateError
 ### `apiError`
 
 ``` swift
-case apiError(:​ String)
+case apiError(: String)
 ```
 
 ### `apiRequestError`
