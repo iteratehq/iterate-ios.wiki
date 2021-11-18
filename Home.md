@@ -1,5 +1,8 @@
 # Types
 
+  - [Iterate](./Iterate):
+    The Iterate class is the primary class of the SDK, the main entry point is the shared singleton property
+  - [IterateError](./IterateError)
   - [Dismissal](./Dismissal)
   - [Displayed](./Displayed)
   - [UserPropertyValue](./UserPropertyValue):
@@ -9,9 +12,6 @@
   - [Prompt](./Prompt)
   - [Trigger](./Trigger)
   - [TriggerOptions](./TriggerOptions)
-  - [IterateError](./IterateError)
-  - [Iterate](./Iterate):
-    The Iterate class is the primary class of the SDK, the main entry point is the shared singleton property
 
 # Global Typealiases
 

@@ -1,7 +1,7 @@
 # ResponsePropertyValue
 
 ``` swift
-public struct ResponsePropertyValue
+public struct ResponsePropertyValue 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct ResponsePropertyValue
 ### `init(_:)`
 
 ``` swift
-public init(_ value: Any)
+public init(_ value: Any) 
 ```
 
 ## Methods
@@ -21,5 +21,5 @@ when passing the value into the survey webview as a
 query parameter
 
 ``` swift
-public func typeString() -> String
+public func typeString() -> String 
 ```

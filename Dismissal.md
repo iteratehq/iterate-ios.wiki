@@ -1,7 +1,7 @@
 # Dismissal
 
 ``` swift
-public struct Dismissal: Codable
+public struct Dismissal: Codable 
 ```
 
 ## Inheritance

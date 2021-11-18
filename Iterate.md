@@ -3,7 +3,7 @@
 The Iterate class is the primary class of the SDK, the main entry point is the shared singleton property
 
 ``` swift
-public final class Iterate
+public final class Iterate 
 ```
 
 ## Properties
@@ -15,7 +15,7 @@ Unless you have uncommon needs you should use this singleton to call methods
 on the Iterate class.
 
 ``` swift
-let shared
+public static let shared 
 ```
 
 ### `PreviewParameter`
@@ -23,7 +23,7 @@ let shared
 Query parameter used to set the preview mode
 
 ``` swift
-let PreviewParameter = "iterate_preview"
+public static let PreviewParameter = "iterate_preview"
 ```
 
 ### `DefaultAPIHost`
@@ -31,7 +31,7 @@ let PreviewParameter = "iterate_preview"
 Default API host
 
 ``` swift
-let DefaultAPIHost = "https://iteratehq.com"
+public static let DefaultAPIHost = "https://iteratehq.com"
 ```
 
 ## Methods
@@ -41,7 +41,7 @@ let DefaultAPIHost = "https://iteratehq.com"
 Send event to determine if a survey should be shown
 
 ``` swift
-public func sendEvent(name: String, complete: ((Survey?, Error?) -> Void)? = nil)
+public func sendEvent(name: String, complete: ((Survey?, Error?) -> Void)? = nil) 
 ```
 
 #### Parameters
@@ -54,7 +54,7 @@ public func sendEvent(name: String, complete: ((Survey?, Error?) -> Void)? = nil
 Configure sets the necessary configuration properties. This should be called before any other methods.
 
 ``` swift
-public func configure(apiKey: String, apiHost: String? = Iterate.DefaultAPIHost)
+public func configure(apiKey: String, apiHost: String? = Iterate.DefaultAPIHost) 
 ```
 
 #### Parameters
@@ -67,7 +67,7 @@ Preview processes the custom scheme url that was used to open the app and sets
 the preview mode to the surveyId passed in
 
 ``` swift
-public func preview(url: URL)
+public func preview(url: URL) 
 ```
 
 #### Parameters
@@ -79,7 +79,7 @@ public func preview(url: URL)
 Preview a specific survey using it's id
 
 ``` swift
-public func preview(surveyId: String)
+public func preview(surveyId: String) 
 ```
 
 #### Parameters
@@ -89,11 +89,17 @@ public func preview(surveyId: String)
 ### `identify(userProperties:)`
 
 ``` swift
-public func identify(userProperties: UserProperties?)
+public func identify(userProperties: UserProperties?) 
 ```
 
 ### `identify(responseProperties:)`
 
 ``` swift
-public func identify(responseProperties: ResponseProperties?)
+public func identify(responseProperties: ResponseProperties?) 
+```
+
+### `reset()`
+
+``` swift
+public func reset() 
 ```

@@ -1,7 +1,7 @@
 # IterateError
 
 ``` swift
-public enum IterateError
+public enum IterateError: Error, Equatable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public enum IterateError
 ### `apiError`
 
 ``` swift
-case apiError(: String)
+case apiError(String)
 ```
 
 ### `apiRequestError`
