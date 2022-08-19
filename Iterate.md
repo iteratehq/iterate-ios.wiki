@@ -49,12 +49,12 @@ public func sendEvent(name: String, complete: ((Survey?, Error?) -> Void)? = nil
   - name: Event name
   - complete: optional callback with the results of the request
 
-### `configure(apiKey:apiHost:)`
+### `configure(apiKey:apiHost:surveyTextFontName:buttonFontName:)`
 
 Configure sets the necessary configuration properties. This should be called before any other methods.
 
 ``` swift
-public func configure(apiKey: String, apiHost: String? = Iterate.DefaultAPIHost) 
+public func configure(apiKey: String, apiHost: String? = Iterate.DefaultAPIHost, surveyTextFontName: String? = nil, buttonFontName: String? = nil) 
 ```
 
 #### Parameters
