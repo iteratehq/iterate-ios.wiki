@@ -17,3 +17,7 @@
 
   - [UserProperties](./UserProperties)
   - [ResponseProperties](./ResponseProperties)
+
+# Extensions
+
+  - [URL](./URL)
