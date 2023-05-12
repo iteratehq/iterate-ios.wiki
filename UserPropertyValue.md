@@ -12,16 +12,24 @@ public struct UserPropertyValue: Codable
 
 ## Initializers
 
+### `init(_:)`
+
+``` swift
+public init<T: Encodable>(_ value: T) 
+```
+
 ### `init(from:)`
 
 ``` swift
 public init(from decoder: Decoder) throws 
 ```
 
-### `init(_:)`
+## Properties
+
+### `value`
 
 ``` swift
-public init<T: Encodable>(_ wrapped: T) 
+public let value: Any
 ```
 
 ## Methods
